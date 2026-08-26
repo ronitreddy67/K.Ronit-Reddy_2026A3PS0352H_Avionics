@@ -1,5 +1,5 @@
 # Task 1: Sorting out the Avionics Depth Data
-**Student:** Ronit Reddy (ID: 2026B3PS____H)
+**Student:** Ronit Reddy (ID: 2026AAPS0352H)
 
 For this task, I needed to take the readings from `Depth Data.csv` and turn them into a graph. It sounded easy at first, but when I actually looked at the file, I realized a lot of the numbers were messed up and also instead of numbers some had strings .
 
